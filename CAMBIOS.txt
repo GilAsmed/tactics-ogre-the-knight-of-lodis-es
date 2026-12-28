@@ -1,0 +1,24 @@
+TACTICS OGRE: THE KNIGHT OF LODIS (ES)
+Cambios principales de la traducción
+
+CONTENIDO TRADUCIDO Y REVISADO
+- Diálogos de historia, escenas de ambas rutas, decisiones, narraciones y avisos: español latino natural, con correcciones de gramática, puntuación, tildes, género y coherencia con el original.
+- Menús, ventanas de ayuda, inventario, equipo, tiendas, fichas de personajes, clases y estadísticas.
+- Nombres y descripciones de objetos, armas, armaduras, hechizos, talentos y emblemas. Se colocaron los nombres largos en una o dos líneas cuando era necesario para evitar recortes.
+- Interfaz de combate: comandos, fases, objetivos, condiciones de victoria y derrota, turnos, estados, avisos de experiencia, cambios de nivel y botines.
+- Rótulos gráficos y avisos del sistema, incluidos los de guardado, confirmación y el mapa. Se ajustaron tamaños, alineaciones, contornos y sombras respetando las fuentes originales.
+- Introducción, indicación «¡PULSA START!», cargos de los créditos oficiales, pantalla de resultados y «Fin».
+
+CONTENIDO CONSERVADO Y MOTIVO
+- Título y logotipos oficiales del juego: mantienen la identidad visual original.
+- Nombres propios de personajes, lugares y términos de la historia cuando no requerían una adaptación; se conserva su identidad y coherencia narrativa.
+- Nombres mitológicos o propios de algunas técnicas, como Fenrir e Ignis Fatuus, y la moneda Goth: se trata de nombres y conceptos propios del universo del juego.
+- Nombres de los botones de la consola (A, B, L, R, START), Game Link y VS: identifican controles o funciones originales y evitan confundir al jugador.
+- Nombres de los integrantes de los créditos oficiales y avisos legales: se respetan los datos y la autoría originales.
+- Música, efectos de sonido, imágenes, animaciones y mecánicas no relacionadas con la traducción: se conserva la experiencia del juego original.
+
+PRUEBAS
+- Final A: 0 caídos y 0 expulsados.
+- Final B: 0 caídos y 0 expulsados.
+- Se verificaron las dos campañas, sus créditos, pantalla de resultados y guardado final en mGBA.
+- No se han comprobado todas las variantes opcionales de diálogo ni el modo de enlace multijugador. Esto no implica que esos textos estén necesariamente sin traducir.
