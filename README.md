@@ -32,4 +32,6 @@ La traducción y las herramientas se realizaron con apoyo de inteligencia artifi
 
 ## Aviso
 
-Proyecto de aficionado, sin ánimo de lucro y sin relación con Flight-Plan, Banpresto ni Atlus. No distribuyas la ROM parcheada: comparte solo el parche.
+Proyecto de aficionados sin ánimo de lucro. Los créditos originales de *Tactics Ogre: The Knight of Lodis* indican © 2001 Nintendo y © 2001 QUEST. Atlus publicó la edición norteamericana. Esta traducción no está afiliada a esas empresas ni a Square Enix.
+
+Los derechos del juego y sus marcas pertenecen a sus respectivos titulares. No distribuyas la ROM parcheada: comparte solo el parche.
