@@ -25,3 +25,11 @@ Se completó la historia principal en español latino en las **rutas A y B**, en
 ## Cambios de la traducción
 
 Consulta [CAMBIOS.txt](CAMBIOS.txt) para conocer el contenido traducido y los elementos conservados del juego original.
+
+## Uso de IA
+
+La traducción y las herramientas se realizaron con apoyo de inteligencia artificial. Para cuidar el resultado, se revisaron y corrigieron los textos y se jugó de principio a fin en mGBA por las rutas A y B.
+
+## Aviso
+
+Proyecto de aficionado, sin ánimo de lucro y sin relación con Flight-Plan, Banpresto ni Atlus. No distribuyas la ROM parcheada: comparte solo el parche.
